@@ -1,4 +1,4 @@
-# talk-template
+# Lecture-Template
 
 A ready-to-fork template for talks, using [remark](https://github.com/gnab/remark), [KaTeX](https://github.com/Khan/KaTeX) and some customised CSS.
 
